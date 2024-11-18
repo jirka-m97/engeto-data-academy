@@ -1,7 +1,5 @@
-print("Práce s Gitem a GitHubem")
+list = list()
+print(type(list))
 
-print("Ahoj")
-
-print("R")
-
-print("hello world!")
+list2 = []
+print(type(list2))
