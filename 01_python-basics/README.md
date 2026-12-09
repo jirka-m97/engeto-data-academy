@@ -1,11 +1,8 @@
-# 01 – Python basics
+# Python basics
 
-First steps with Python from the ENGETO Online Python Academy: creating lists,
-checking their type and appending items.
+My first steps in the ENGETO Online Python Academy: creating a list, checking its type
+and appending items. `module.py` is empty.
 
-| File | Content |
-|------|---------|
-| `main.py` | Experiments with the `list` data type. |
-| `module.py` | Empty helper module. |
-
-Run: `python main.py`
+```
+python main.py
+```
