@@ -29,6 +29,6 @@ engeto-data-academy/
 
 ## Origin
 
-This repository merges these former repositories (now archived):
+This repository merges these former repositories:
 `Engeto`, `Engeto_ukoly`, `Ukol_2`, `Engeto_SQL_project`, `PowerBI_project`.
 The code was moved into folders without any changes.
