@@ -6,7 +6,7 @@ author: Jiří Mach
 email: machi@vscht.cz
 """
 
-# Import knihoven 
+# Import knihoven (není nutné dodávat soubor requirements.txt, jedná se o builtin knihovny)
 import time
 import random
 
