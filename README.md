@@ -1,8 +1,7 @@
 # ENGETO – course projects
 
 Projects I completed in the ENGETO **Online Python Academy** and **Data Academy** (2024–2025).
-Each project lives in its own folder. The full commit history of the original
-repositories is preserved here.
+Each project lives in its own folder.
 
 | # | Project | Tech | Description |
 |---|---------|------|-------------|
@@ -26,9 +25,3 @@ engeto-data-academy/
 ├── 05_sql-project/         # table definitions + answers to questions 1–5
 └── 06_power-bi-project/    # project_PowerBI.pbix
 ```
-
-## Origin
-
-This repository merges these former repositories:
-`Engeto`, `Engeto_ukoly`, `Ukol_2`, `Engeto_SQL_project`, `PowerBI_project`.
-The code was moved into folders without any changes.
